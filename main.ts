@@ -393,7 +393,9 @@ for (let i = 0; i < 3; i++) {
   if (deck.length > 2) throw new Error(`HERO ${i} deck ${deck.length} lines`);
   let dy = hy + 4;
   for (const ln of deck) {
-    drawText(x, dy, ln, 20, INK, 0, 0.11);
+    // Deck strokes at weight 0.12 (not 0.11): the 300px legibility check
+    // showed the thinner deck strokes going faint at thumbnail size.
+    drawText(x, dy, ln, 20, INK, 0, 0.12);
     dy += 24;
   }
 }
@@ -429,7 +431,9 @@ for (let r = 0; r < 2; r++) {
     if (deck.length > 2) throw new Error(`MID ${r}${c} deck ${deck.length} lines`);
     let dy = hy + 2;
     for (const ln of deck) {
-      drawText(x, dy, ln, 20, INK, 0, 0.11);
+      // Same 0.12 deck weight as the heroes: thicker strokes stay
+      // readable when the page is shown at 300 px.
+      drawText(x, dy, ln, 20, INK, 0, 0.12);
       dy += 24;
     }
   }
