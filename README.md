@@ -1,5 +1,6 @@
 # news-image-20261128 v2 — 16 sourced stories, big type, verified UTC time chips
 
+[![News-image 20261128](https://make.fun/badge/news-image-20261128.svg)](https://make.fun/bounty/news-image-20261128)
 [![Rank](https://make.fun/badge/news-image-20261128/zesty-pika-87/news-image-20261128-v2-entry/rank.svg)](https://make.fun/bounty/news-image-20261128)
 [![Reward](https://make.fun/badge/news-image-20261128/zesty-pika-87/news-image-20261128-v2-entry/reward.svg)](https://make.fun/bounty/news-image-20261128)
 [![Wins](https://make.fun/badge/news-image-20261128/zesty-pika-87/news-image-20261128-v2-entry/wins.svg)](https://make.fun/bounty/news-image-20261128)
